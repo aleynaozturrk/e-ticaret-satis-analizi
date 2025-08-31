@@ -10,7 +10,7 @@ Bu projede aşağıdaki adımları izleyerek ham veriyi eyleme geçirilebilir bi
 
 1.  **Veri Temizliği ve Ön İşleme:** Eksik ve hatalı veriler ayıklandı, veri tipleri düzenlendi ve analiz için gerekli formatlara dönüştürüldü.
 2.  **Özellik Mühendisliği (Feature Engineering):** Toplam harcama (`TotalPrice`) ve işlem tarihi gibi yeni özellikler oluşturuldu.
-3.  **Keşifçi Veri Analizi (EDA):** Aylık ve haftalık satış trendleri, en çok satan ürünler ve en kârlı ülkeler keşfedildi.
+3.  **Keşifçi Veri Analizi (EDA):** Aylık ve haftalık satış trendleri ve en çok satan ürünler keşfedildi.
 4.  **RFM (Recency, Frequency, Monetary) Analizi:** Müşteriler, satın alma davranışlarına göre 6 farklı segmente ayrıldı.
 
 <br>
@@ -67,5 +67,3 @@ RFM analizi, müşterilerimizi 6 farklı gruba ayırdı. Pasta grafik, her bir s
 4.  Jupyter Notebook dosyasını (`.ipynb`) açarak tüm kodu çalıştırın ve analizi adımları kendiniz görün.
 
 ---
-
-Bu düzeltmeyle, `README.md` dosyan hem yerel olarak hem de GitHub'da sorunsuz bir şekilde görüntülenecektir. Projen artık paylaşılmaya hazır!
